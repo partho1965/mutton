@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Handi Mutton - Taste of Tradition</title>
+    <meta name="description" content="Authentic Handi Mutton Restaurant in Dibrugarh. Family friendly, traditional recipes, and warm hospitality.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,700;1,400&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            50: '#fff7ed',
+                            100: '#ffedd5',
+                            500: '#f97316',
+                            600: '#ea580c',
+                            800: '#9a3412',
+                            900: '#7c2d12',
+                        },
+                        cream: '#FFFDD0',
+                    },
+                    fontFamily: {
+                        serif: ['Merriweather', 'serif'],
+                        sans: ['Open Sans', 'sans-serif'],
+                    },
+                    backgroundImage: {
+                        'pattern': "url('https://www.transparenttextures.com/patterns/food.png')",
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { font-family: 'Open Sans', sans-serif; }
+        h1, h2, h3, h4 { font-family: 'Merriweather', serif; }
+        .clip-slant { clip-path: polygon(0 0, 100% 0, 100% 85%, 0 100%); }
+    </style>
+</head>
+<body class="bg-brand-50 text-brand-900">
+
+    <!-- Top Bar -->
+    <div class="bg-brand-900 text-brand-100 py-2 text-center text-sm font-semibold hidden sm:block">
+        Open Daily: 10:00 AM - 08:00 PM | Call for Reservations: +91 9876543210
+    </div>
+
+    <!-- Navigation -->
+    <nav class="sticky top-0 z-50 bg-white shadow-md bg-opacity-95 backdrop-blur">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex items-center space-x-2">
+                    <div class="bg-brand-600 text-white p-2 rounded-lg">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 18.657A8 8 0 016.343 7.343S7 9 9 10c0-2 .5-5 2.986-7C14 5 16.09 5.777 17.656 7.343A7.975 7.975 0 0120 13a7.975 7.975 0 01-2.343 5.657z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.879 16.121A3 3 0 1012.015 11L11 14H9c0 .768.293 1.536.879 2.121z"></path></svg>
+                    </div>
+                    <span class="text-2xl font-bold text-brand-800">Handi Mutton</span>
+                </div>
+                <div class="hidden md:flex space-x-8 font-medium">
+                    <a href="#" class="text-brand-900 hover:text-brand-600">Home</a>
+                    <a href="#menu" class="text-brand-900 hover:text-brand-600">Our Menu</a>
+                    <a href="#story" class="text-brand-900 hover:text-brand-600">Our Story</a>
+                    <a href="#contact" class="px-5 py-2 bg-brand-600 text-white rounded-full hover:bg-brand-700 shadow-md transition transform hover:scale-105">Book Table</a>
+                </div>
+                 <!-- Mobile menu button -->
+                 <div class="md:hidden flex items-center">
+                    <button class="mobile-menu-button focus:outline-none">
+                        <svg class="w-6 h-6 text-brand-800" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="relative bg-white overflow-hidden">
+        <div class="max-w-7xl mx-auto">
+            <div class="relative z-10 pb-8 bg-white sm:pb-16 md:pb-20 lg:max-w-2xl lg:w-full lg:pb-28 xl:pb-32 clip-slant min-h-[85vh] flex flex-col justify-center">
+                <main class="mt-10 mx-auto max-w-7xl px-4 sm:mt-12 sm:px-6 md:mt-16 lg:mt-20 lg:px-8 xl:mt-28">
+                    <div class="sm:text-center lg:text-left">
+                        <span class="inline-block py-1 px-3 rounded-full bg-brand-100 text-brand-800 text-sm font-bold mb-4 tracking-wide uppercase">Dibrugarh's Best Kept Secret</span>
+                        <h1 class="text-4xl tracking-tight font-extrabold text-brand-900 sm:text-5xl md:text-6xl">
+                            <span class="block xl:inline">Authentic Mutton</span>
+                            <span class="block text-brand-600 xl:inline">Cooked with Love</span>
+                        </h1>
+                        <p class="mt-3 text-base text-gray-500 sm:mt-5 sm:text-lg sm:max-w-xl sm:mx-auto md:mt-5 md:text-xl lg:mx-0">
+                            Taste the tradition in every bite. Our Handi Mutton is slow-cooked for 6 hours in clay pots using a secret family recipe.
+                        </p>
+                        <div class="mt-8 flex gap-4 justify-center lg:justify-start">
+                             <a href="https://wa.me/919876543210" class="flex items-center justify-center px-8 py-3 border border-transparent text-base font-medium rounded-md text-white bg-green-600 hover:bg-green-700 md:py-4 md:text-lg shadow-lg">
+                                <svg class="w-5 h-5 mr-2" fill="currentColor" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.628 1.213 2.827c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+                                WhatsApp Order
+                            </a>
+                        </div>
+                    </div>
+                </main>
+            </div>
+        </div>
+        <div class="lg:absolute lg:inset-y-0 lg:right-0 lg:w-1/2">
+            <img class="h-56 w-full object-cover object-center sm:h-72 md:h-96 lg:w-full lg:h-full" src="https://desikhao.in/assets/BackPic-2gBht5ZR.png" alt="Delicious Handi Mutton">
+        </div>
+    </header>
+
+    <!-- Services Grid -->
+    <section id="menu" class="py-16 bg-brand-50 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center">
+                <h2 class="text-3xl font-extrabold text-brand-900 sm:text-4xl font-serif">Our Signature Dishes</h2>
+                <p class="mt-4 text-xl text-brand-800 opacity-80">Simple menu, extraordinary taste.</p>
+            </div>
+            
+            <div class="mt-12 grid gap-8 grid-cols-1 md:grid-cols-2 lg:grid-cols-3">
+                <!-- Card 1 -->
+                <div class="bg-white rounded-2xl shadow-xl overflow-hidden transform hover:-translate-y-1 transition duration-300">
+                    <div class="h-56 bg-gray-200">
+                        <img class="w-full h-full object-cover" src="https://images.unsplash.com/photo-1543353071-10c8ba85a904?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Dish">
+                    </div>
+                    <div class="p-8">
+                        <div class="flex justify-between items-baseline">
+                            <h3 class="text-xl font-bold text-gray-900 font-serif">Mutton Handi</h3>
+                            <span class="text-brand-600 font-bold text-lg">₹350</span>
+                        </div>
+                        <p class="mt-4 text-gray-600">Our flagship dish. Tender mutton pieces cooked in earthy clay pots with whole spices.</p>
+                    </div>
+                </div>
+
+                 <!-- Card 2 -->
+                 <div class="bg-white rounded-2xl shadow-xl overflow-hidden transform hover:-translate-y-1 transition duration-300">
+                    <div class="h-56 bg-gray-200">
+                        <img class="w-full h-full object-cover" src="https://images.unsplash.com/photo-1514516602057-19b226995037?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Dish">
+                    </div>
+                    <div class="p-8">
+                        <div class="flex justify-between items-baseline">
+                            <h3 class="text-xl font-bold text-gray-900 font-serif">Veg Thali</h3>
+                            <span class="text-brand-600 font-bold text-lg">₹150</span>
+                        </div>
+                        <p class="mt-4 text-gray-600">For our vegetarian friends. A wholesome meal with paneer, dal, seasonal sabzi, and roti.</p>
+                    </div>
+                </div>
+
+                 <!-- Card 3 -->
+                 <div class="bg-white rounded-2xl shadow-xl overflow-hidden transform hover:-translate-y-1 transition duration-300">
+                    <div class="h-56 bg-gray-200">
+                        <img class="w-full h-full object-cover" src="https://images.unsplash.com/photo-1588166524941-3bf61a9c41db?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Dish">
+                    </div>
+                    <div class="p-8">
+                        <div class="flex justify-between items-baseline">
+                            <h3 class="text-xl font-bold text-gray-900 font-serif">Chicken Curry</h3>
+                            <span class="text-brand-600 font-bold text-lg">₹220</span>
+                        </div>
+                        <p class="mt-4 text-gray-600">Locally sourced chicken cooked in a thick, flavorful gravy. Best enjoyed with buttery naan.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="py-16 bg-brand-800 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 text-center">
+                <div class="p-4">
+                    <span class="block text-4xl mb-2">🌿</span>
+                    <h3 class="text-lg font-bold font-serif">Fresh Ingredients</h3>
+                    <p class="text-brand-100 text-sm mt-2">Sourced daily from local farmers.</p>
+                </div>
+                <div class="p-4">
+                    <span class="block text-4xl mb-2">🔥</span>
+                    <h3 class="text-lg font-bold font-serif">Clay Pot Cooking</h3>
+                    <p class="text-brand-100 text-sm mt-2">Traditional method for authentic taste.</p>
+                </div>
+                <div class="p-4">
+                    <span class="block text-4xl mb-2">❤️</span>
+                    <h3 class="text-lg font-bold font-serif">Family Recipe</h3>
+                    <p class="text-brand-100 text-sm mt-2">Passed down for 3 generations.</p>
+                </div>
+                <div class="p-4">
+                    <span class="block text-4xl mb-2">🛵</span>
+                    <h3 class="text-lg font-bold font-serif">Home Delivery</h3>
+                    <p class="text-brand-100 text-sm mt-2">Hot food at your doorstep.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="story" class="py-16 bg-white overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="lg:grid lg:grid-cols-2 lg:gap-8 bg-brand-50 rounded-3xl p-8 lg:p-12 shadow-inner">
+                <div class="relative h-64 lg:h-full w-full">
+                    <img class="absolute inset-0 w-full h-full object-cover rounded-2xl shadow-lg transform -rotate-2 hover:rotate-0 transition duration-500" src="https://images.unsplash.com/photo-1552566626-52f8b828add9?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Restaurant interior">
+                </div>
+                <div class="mt-8 lg:mt-0 flex flex-col justify-center">
+                    <h2 class="text-3xl font-extrabold text-brand-900 font-serif">Our Story</h2>
+                    <p class="mt-4 text-lg text-gray-700 leading-relaxed">
+                        Handi Mutton was born from a simple desire: to bring the nostalgic taste of home-cooked Sunday mutton curry to everyone in Dibrugarh.
+                    </p>
+                    <p class="mt-4 text-lg text-gray-700 leading-relaxed">
+                        We started as a small cloud kitchen and have grown into a beloved local spot, thanks to the love and support of our customers. We promise to keep the flavors authentic and the smiles genuine.
+                    </p>
+                    <div class="mt-8">
+                        <img class="h-16 opacity-80" src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Signature_sample.svg/1200px-Signature_sample.svg.png" alt="Signature">
+                        <p class="text-sm text-gray-500 mt-2">- The Owner</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-16">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl font-extrabold text-brand-900 font-serif mb-12">Loved by Dibrugarh</h2>
+            <div class="grid gap-8 md:grid-cols-3">
+                <div class="bg-white p-6 rounded-xl shadow-lg border border-brand-100">
+                    <div class="flex justify-center -mt-12">
+                        <img class="w-20 h-20 rounded-full border-4 border-white shadow-md" src="https://i.pravatar.cc/150?img=65" alt="User">
+                    </div>
+                    <p class="mt-4 text-gray-600 italic">"The taste is exactly like my grandmother's cooking. Absolutely love it!"</p>
+                    <p class="mt-4 font-bold text-brand-800">- Arun D.</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-lg border border-brand-100">
+                    <div class="flex justify-center -mt-12">
+                        <img class="w-20 h-20 rounded-full border-4 border-white shadow-md" src="https://i.pravatar.cc/150?img=49" alt="User">
+                    </div>
+                    <p class="mt-4 text-gray-600 italic">"Best place for a Sunday family lunch. The service is very warm."</p>
+                    <p class="mt-4 font-bold text-brand-800">- Meera K.</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-lg border border-brand-100">
+                    <div class="flex justify-center -mt-12">
+                        <img class="w-20 h-20 rounded-full border-4 border-white shadow-md" src="https://i.pravatar.cc/150?img=68" alt="User">
+                    </div>
+                    <p class="mt-4 text-gray-600 italic">"Good portion sizes and very reasonable prices. Highly recommended."</p>
+                    <p class="mt-4 font-bold text-brand-800">- Suman B.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location & Contact -->
+    <section id="contact" class="bg-gray-50 py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 bg-white rounded-2xl shadow-xl overflow-hidden">
+                <div class="p-8 md:p-12">
+                    <h2 class="text-3xl font-bold text-brand-900 font-serif mb-6">Visit Us</h2>
+                    <ul class="space-y-4 text-gray-600">
+                        <li class="flex items-start">
+                            <span class="mr-3 text-brand-600">📍</span>
+                            <span>Opposite City Centre,<br>Mancotta Road, Dibrugarh,<br>Assam - 786001</span>
+                        </li>
+                        <li class="flex items-center">
+                            <span class="mr-3 text-brand-600">📞</span>
+                            <a href="tel:9876543210" class="hover:text-brand-600">+91 9876543210</a>
+                        </li>
+                        <li class="flex items-center">
+                            <span class="mr-3 text-brand-600">📧</span>
+                            <a href="mailto:contact@handimutton.com" class="hover:text-brand-600">contact@handimutton.com</a>
+                        </li>
+                    </ul>
+                    <div class="mt-8">
+                        <h3 class="text-lg font-bold text-brand-900 mb-4">Send us a message</h3>
+                        <form class="space-y-4">
+                            <input type="text" placeholder="Your Name" class="w-full p-3 bg-gray-50 rounded-lg border border-gray-200 focus:outline-none focus:border-brand-500">
+                            <input type="text" placeholder="Phone Number" class="w-full p-3 bg-gray-50 rounded-lg border border-gray-200 focus:outline-none focus:border-brand-500">
+                            <button class="w-full bg-brand-600 text-white font-bold py-3 rounded-lg hover:bg-brand-700 transition">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+                <div class="h-full min-h-[400px] w-full bg-gray-200 relative">
+                     <!-- Minimalist Map Placeholder since iframe can be heavy/blocked -->
+                     <img src="https://images.unsplash.com/photo-1569336415962-a4bd9f69cd83?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" class="absolute inset-0 w-full h-full object-cover">
+                     <div class="absolute inset-0 bg-black bg-opacity-30 flex items-center justify-center">
+                        <div class="bg-white p-4 rounded-lg shadow-lg text-center">
+                            <p class="font-bold text-gray-900">Find us on Google Maps</p>
+                            <a href="#" class="text-brand-600 underline text-sm">Click to View</a>
+                        </div>
+                     </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-brand-900 text-brand-100 py-8 text-center">
+        <p class="font-serif text-lg font-bold">Handi Mutton Restaurant</p>
+        <p class="text-sm mt-2 opacity-70">Serving Dibrugarh with Love Since 2014</p>
+        <p class="text-xs mt-4 opacity-50">&copy; 2024 All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
